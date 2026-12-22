@@ -47,8 +47,9 @@ npm run lint
 
 ## On the iPhone
 
-The workflow in `.github/workflows/deploy.yml` deploys to GitHub Pages on every push to `main`.
-It runs only when the repository is public, or private on a paid plan. Open the Pages URL in Safari, then
+The workflow in `.github/workflows/deploy.yml` builds the app (dictionaries included) and deploys it to
+GitHub Pages on every push to `main`. Because the repository is called `vocab`, it is served at
+**https://selin-tuerkoglu.com/vocab/**, next to my website; nothing has to be copied by hand. Open it in Safari, then
 **Share → Add to Home Screen**. The app then opens full-screen and works offline.
 
 For quick testing without deploying, run `npm run dev` on your Mac. Then open the "Network" URL it prints
